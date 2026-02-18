@@ -7,7 +7,7 @@ FOLDER_PATH = os.getcwd() # current working directory
 # file type mapping 
 FILE_TYPES = {
     'Images': ['.jpg', '.jpeg', '.png', '.gif', '.bmp'],
-    'Documents': ['.pdf', '.docx', '.txt', '.xlsx', '.pptx'],
+    'Documents': ['.pdf', '.docx', '.xlsx', '.pptx'],
     'Audio': ['.mp3', '.wav', '.aac'],
     'Videos': ['.mp4', '.avi', '.mkv'],
     'Archives': ['.zip', '.rar', '.tar.gz'],
